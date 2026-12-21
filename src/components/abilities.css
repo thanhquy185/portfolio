@@ -1,0 +1,88 @@
+.abilities-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.ability-card {
+  --ability-color: #4f7563;
+  --ability-background: #e8f3ee;
+  display: flex;
+  flex-direction: column;
+  min-height: 184px;
+  padding: 18px;
+  border: 1px solid #e1e4df;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 5px 20px rgba(30, 48, 41, .035);
+  transition: border-color .2s, box-shadow .2s;
+}
+
+.ability-card:hover {
+  border-color: #cbd5cb;
+  box-shadow: 0 14px 28px rgba(30, 48, 41, .09);
+}
+
+.ability-card--sky { --ability-color: #417b9b; --ability-background: #e5f0f5; }
+.ability-card--coral { --ability-color: #b46b59; --ability-background: #f8eae6; }
+.ability-card--violet { --ability-color: #78689e; --ability-background: #efebf6; }
+.ability-card--mint { --ability-color: #477f6a; --ability-background: #e7f3ec; }
+.ability-card--amber { --ability-color: #a67b3f; --ability-background: #f8f0dd; }
+.ability-card--blue { --ability-color: #5b76a0; --ability-background: #eaf0f9; }
+
+.ability-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.ability-icon {
+  display: grid;
+  place-items: center;
+  width: 50px;
+  height: 50px;
+  flex: none;
+  border-radius: 10px;
+  color: var(--ability-color);
+  background: var(--ability-background);
+}
+
+.ability-count {
+  color: #a7aea9;
+  font-size: .62rem;
+  font-weight: 750;
+  letter-spacing: .09em;
+  font-variant-numeric: tabular-nums;
+}
+
+.ability-card h3 {
+  color: #243630;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -.025em;
+  line-height: 1.35;
+  margin: 0 0 8px;
+}
+
+.ability-card p {
+  color: #6e7971;
+  font-size: .79rem;
+  line-height: 1.62;
+  margin: 0;
+}
+
+@media (max-width: 500px) {
+  .abilities-grid { grid-template-columns: 1fr; gap: 8px; }
+  .ability-card { min-height: 0; padding: 20px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ability-card { transition: none; }
+}
+
+@media print {
+  .ability-card { break-inside: avoid; box-shadow: none; }
+  .abilities-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

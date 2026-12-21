@@ -30,7 +30,7 @@ interface Project {
 
 const projects: Project[] = [
   {
-    title: "VINAEATERY - Hệ thống quản lý nhà hàng thông minh",
+    title: "VinaEatery - Hệ thống quản lý nhà hàng thông minh",
     role: "Fullstack",
     shortDescription:
       "Hệ thống quản lý nhà hàng thông minh với React, Spring Boot và MySQL",
