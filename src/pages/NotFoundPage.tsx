@@ -1,25 +1,35 @@
-const NotFoundPage = () => {
-  return (
-    <div className="min-h-screen flex flex-col items-center justify-center bg-gradient-to-br from-gray-50 to-blue-50 p-6 text-center">
-      <div className="space-y-6 max-w-md">
-        <div className="space-y-3">
-          <h1 className="text-8xl font-bold text-blue-600">404</h1>
-          <h2 className="text-2xl font-semibold text-gray-800">
-            Page Not Found
-          </h2>
-          <p className="text-muted-foreground">
-            The page you're looking for doesn't exist or may have been moved.
-          </p>
-        </div>
-        <div className="flex flex-col sm:flex-row gap-3 justify-center">
-          <button className="bg-blue-600 p-3 font-medium text-white rounded-md">
-            <a href="/">Return Home</a>
+import { ArrowLeft, ArrowUpRight, House } from "lucide-react";
+import "@/assets/styles/portfolio.css";
+import "@/assets/styles/not-found.css";
+
+const NotFoundPage: React.FC = () => (
+  <div className="portfolio not-found-page">
+    <main className="not-found-card" aria-labelledby="not-found-title">
+      <div className="not-found-art" aria-hidden="true">
+        <span className="not-found-code">404</span>
+        <span className="not-found-badge">TRANG KHÔNG TỒN TẠI</span>
+      </div>
+      <div className="not-found-content">
+        <span className="handwritten not-found-note">Ơ, bạn đi lạc rồi!</span>
+        <h1 id="not-found-title">Không tìm thấy trang</h1>
+        <p className="not-found-description">
+          Đường dẫn này không tồn tại hoặc đã được chuyển đi nơi khác.
+          Hãy quay lại portfolio để tiếp tục nhé.
+        </p>
+        <div className="not-found-actions">
+          <a className="not-found-home" href="/">
+            <House size={18} />
+            <span>Về trang chủ</span>
+            <ArrowUpRight size={16} />
+          </a>
+          <button className="not-found-back" type="button" onClick={() => window.history.back()}>
+            <ArrowLeft size={17} />
+            <span>Quay lại</span>
           </button>
-          <button onClick={() => window.history.back()}>Go Back</button>
         </div>
       </div>
-    </div>
-  );
-};
+    </main>
+  </div>
+);
 
 export default NotFoundPage;

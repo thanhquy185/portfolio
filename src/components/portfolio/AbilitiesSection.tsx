@@ -8,7 +8,8 @@ import {
   Smartphone,
   type LucideIcon,
 } from "lucide-react";
-import "./abilities.css";
+import "@/assets/styles/abilities.css";
+import PortfolioSection from "./PortfolioSection";
 
 type Ability = {
   title: string;
@@ -60,7 +61,8 @@ const AbilitiesSection: React.FC = () => {
   const reduceMotion = useReducedMotion();
 
   return (
-    <div className="abilities-grid">
+    <PortfolioSection id="abilities" title="✦ Năng lực" ribbonClass="ribbon-teal">
+      <div className="abilities-grid">
         {abilities.map(({ title, description, icon: Icon, tone }, index) => (
           <motion.article
             className={"ability-card ability-card--" + tone}
@@ -79,7 +81,8 @@ const AbilitiesSection: React.FC = () => {
             <p>{description}</p>
           </motion.article>
         ))}
-    </div>
+      </div>
+    </PortfolioSection>
   );
 };
 
