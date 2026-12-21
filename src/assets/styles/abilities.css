@@ -23,12 +23,12 @@
   box-shadow: 0 14px 28px rgba(30, 48, 41, .09);
 }
 
-.ability-card--sky { --ability-color: #417b9b; --ability-background: #e5f0f5; }
-.ability-card--coral { --ability-color: #b46b59; --ability-background: #f8eae6; }
-.ability-card--violet { --ability-color: #78689e; --ability-background: #efebf6; }
-.ability-card--mint { --ability-color: #477f6a; --ability-background: #e7f3ec; }
-.ability-card--amber { --ability-color: #a67b3f; --ability-background: #f8f0dd; }
-.ability-card--blue { --ability-color: #5b76a0; --ability-background: #eaf0f9; }
+.ability-card--sky { --ability-color: #0a709d; --ability-background: #e5f0f5; }
+.ability-card--coral { --ability-color: #b3442e; --ability-background: #f8eae6; }
+.ability-card--violet { --ability-color: #7447af; --ability-background: #efebf6; }
+.ability-card--mint { --ability-color: #117b5e; --ability-background: #e7f3ec; }
+.ability-card--amber { --ability-color: #8b600b; --ability-background: #f8f0dd; }
+.ability-card--blue { --ability-color: #2f65a5; --ability-background: #eaf0f9; }
 
 .ability-card-top {
   display: flex;
